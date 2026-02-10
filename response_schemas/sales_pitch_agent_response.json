@@ -1,0 +1,57 @@
+{
+  "agent_name": "Sales Pitch Agent",
+  "agent_id": "698b5b318c4a78b224c63ed7",
+  "agent_purpose": "Generates executive summary sales pitches from uploaded product documentation",
+  "description": "Standard text agent that returns a sales pitch with structured data fields including pitch content, value propositions, key benefits, and a call to action.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "pitch_content": "string",
+        "value_propositions": "string",
+        "key_benefits": "string",
+        "call_to_action": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Executive summary sales pitch for a hypothetical cloud-based business analytics platform.",
+      "data": {
+        "pitch_content": "## Executive Summary: Unlock Growth with CloudEdge Business Analytics Platform\n\nIn today's data-driven world, actionable insights are the catalyst for business innovation and growth. CloudEdge empowers your organization with industry-leading analytics, enabling confident, fast decisions that drive undeniable ROI.\n\n### Value Proposition\nCloudEdge transforms raw data into strategic assets, equipping your leadership team with next-level analytics, AI-powered forecasting, and real-time collaboration\u2014securely, from anywhere.\n\n### Key Benefits\n- **Accelerate Decision-Making:** Harness real-time data visualization and AI-driven insights to identify trends and outpace competitors.\n- **Reduce IT Burden & Costs:** Cloud-native architecture eliminates expensive infrastructure investments and simplifies management.\n- **Scalability On Demand:** Seamlessly scale analytics capacity as your business grows, without disruption or downtime.\n- **Drive Collaboration:** Unified platform enables cross-department teams to share dashboards, KPIs, and findings instantly.\n- **Enterprise-Grade Security:** Protect sensitive data and ensure compliance with advanced security protocols and governance tools.\n\n### Differentiators\n- Patented AI algorithms deliver deeper predictive insights than any competitor.\n- 99.99% system uptime backed by world-class SLAs.\n- White-glove onboarding and 24/7 executive support team.\n\n### Next Steps\nImagine what your organization can achieve with the right insights, delivered in real time. Schedule an executive briefing with our analytics specialists today and discover how CloudEdge can fuel your next wave of growth.",
+        "value_propositions": "Real-time analytics, AI-powered forecasting, Cloud-native scalability, Enterprise security, Unified collaboration",
+        "key_benefits": "Accelerate decision-making, Reduce IT costs, Scalability on demand, Drive collaboration, Enterprise-grade security",
+        "call_to_action": "Schedule an executive briefing with our analytics specialists today and discover how CloudEdge can fuel your next wave of growth."
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Agent",
+      "timestamp": "2024-06-13T18:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T16:24:05.601458",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Executive summary sales pitch for a hypothetical cloud-based business analytics platform.",
+      "data": {
+        "pitch_content": "## Executive Summary: Unlock Growth with CloudEdge Business Analytics Platform\n\nIn today's data-driven world, actionable insights are the catalyst for business innovation and growth. CloudEdge empowers your organization with industry-leading analytics, enabling confident, fast decisions that drive undeniable ROI.\n\n### Value Proposition\nCloudEdge transforms raw data into strategic assets, equipping your leadership team with next-level analytics, AI-powered forecasting, and real-time collaboration\u2014securely, from anywhere.\n\n### Key Benefits\n- **Accelerate Decision-Making:** Harness real-time data visualization and AI-driven insights to identify trends and outpace competitors.\n- **Reduce IT Burden & Costs:** Cloud-native architecture eliminates expensive infrastructure investments and simplifies management.\n- **Scalability On Demand:** Seamlessly scale analytics capacity as your business grows, without disruption or downtime.\n- **Drive Collaboration:** Unified platform enables cross-department teams to share dashboards, KPIs, and findings instantly.\n- **Enterprise-Grade Security:** Protect sensitive data and ensure compliance with advanced security protocols and governance tools.\n\n### Differentiators\n- Patented AI algorithms deliver deeper predictive insights than any competitor.\n- 99.99% system uptime backed by world-class SLAs.\n- White-glove onboarding and 24/7 executive support team.\n\n### Next Steps\nImagine what your organization can achieve with the right insights, delivered in real time. Schedule an executive briefing with our analytics specialists today and discover how CloudEdge can fuel your next wave of growth.",
+        "value_propositions": "Real-time analytics, AI-powered forecasting, Cloud-native scalability, Enterprise security, Unified collaboration",
+        "key_benefits": "Accelerate decision-making, Reduce IT costs, Scalability on demand, Drive collaboration, Enterprise-grade security",
+        "call_to_action": "Schedule an executive briefing with our analytics specialists today and discover how CloudEdge can fuel your next wave of growth."
+      }
+    },
+    "metadata": {
+      "agent_name": "Sales Pitch Agent",
+      "timestamp": "2024-06-13T18:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "agents": [
+    {
+      "name": "Sales Pitch Agent",
+      "agent_id": "698b5b318c4a78b224c63ed7",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "698b5b1ebc05ca46d093273d",
+      "rag_name": "productdocumentskbrymj"
+    }
+  ],
+  "workflow": "single_agent",
+  "rag_ids": ["698b5b1ebc05ca46d093273d"]
+}
